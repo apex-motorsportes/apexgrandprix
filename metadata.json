@@ -1,0 +1,6 @@
+{
+  "name": "Apex Motorsport Manager",
+  "description": "Simulador completo de gerenciamento de equipe de automobilismo com criação de escuderia, mercado de pilotos, desenvolvimento técnico, economia, eventos dinâmicos e corridas animadas ao vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
